@@ -46,6 +46,7 @@ _Bitcoin Lightning wallets that support sending and receiving to **Lightning Add
 | [@lntxbot](https://lntxbot.com/)                                  | ☑️         | ☑️         |
 | [@LightningTipBot](https://github.com/LightningTipBot/LightningTipBot) | ☑️         | ☑️         |
 | [Machankura](https://8333.mobi/)                                  | ☑️         | ☑️         |
+| [Manna](https://mannabitcoin.com/)                                | ☑️         | ☑️         |
 | [Mash](https://getmash.com/)                                      | ----      |   ☑️       |
 | [Muun](https://muun.com/)                                         |           |           |
 | [NiceHash](https://www.nicehash.com/)                                  | ☑️         | ☑️         |
